@@ -1,195 +1,118 @@
+
 <div align="center">
 
-<!-- Hero Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=300&section=header&text=Tanmaya%20Tilavalli&fontSize=50&fontColor=fff&animation=twinkling" width="100%" alt="Banner">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=220&section=header&text=Tanmaya%20Tilavalli&fontSize=48&fontColor=fff" width="100%" alt="Tanmaya Tilavalli banner">
 
-<!-- Animated Typing Effect -->
-<h1>
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=32&duration=3000&pause=500&color=00f7ff&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;AI+%26+ML+Engineer;Data+Scientist" alt="Typing SVG">
-</h1>
+# AI/ML Learner | Data Science | Product Management
 
-<p>
-  <img src="https://img.shields.io/badge/Building-Intelligent%20Solutions-00f7ff?style=for-the-badge" alt="Badge">
-</p>
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=700&color=00C8D7&center=true&vCenter=true&width=650&lines=Building+with+data+and+technology;Learning+Backend+Development+and+AI%2FML;Exploring+Product+Management" alt="Typing introduction">
 
-<!-- Skill Dashboard -->
-<h2>⚡ Tech Stack</h2>
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0D1117?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-website-bay-xi-70.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tanmaya-tilavalli-8b79272a7/)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tanmayatilavalli@gmail.com)
 
-<table>
-  <tr>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=python" width="48" height="48" alt="Python">
-      <br>Python
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=pytorch" width="48" height="48" alt="PyTorch">
-      <br>PyTorch
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=tensorflow" width="48" height="48" alt="TensorFlow">
-      <br>TensorFlow
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=fastapi" width="48" height="48" alt="FastAPI">
-      <br>FastAPI
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=flask" width="48" height="48" alt="Flask">
-      <br>Flask
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=mysql" width="48" height="48" alt="MySQL">
-      <br>SQL
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="Git">
-      <br>Git
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=github" width="48" height="48" alt="GitHub">
-      <br>GitHub
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=vscode" width="48" height="48" alt="VS Code">
-      <br>VS Code
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=figma" width="48" height="48" alt="Figma">
-      <br>Figma
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=js" width="48" height="48" alt="JavaScript">
-      <br>JavaScript
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=html" width="48" height="48" alt="HTML">
-      <br>HTML
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=css" width="48" height="48" alt="CSS">
-      <br>CSS
-    </td>
-    <td align="center" width="96">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" width="48" height="48" alt="Jupyter">
-      <br>Jupyter
-    </td>
-    <td align="center" width="96">
-      <a href="https://www.youtube.com/@n8n-io/videos">
-        <img src="https://img.icons8.com/color/48/n8n.png" width="48" height="48" alt="n8n">
-      </a>
-      <br>n8n
-    </td>
-    <td align="center" width="96">
-      <img src="https://img.icons8.com/color/48/canva.png" width="48" height="48" alt="Canva">
-      <br>Canva
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=postgres" width="48" height="48" alt="PostgreSQL">
-      <br>PostgreSQL
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=docker" width="48" height="48" alt="Docker">
-      <br>Docker
-    </td>
-  </tr>
-</table>
+</div>
 
-<!-- SVG Separator -->
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" alt="Separator">
+---
 
-<!-- Current Focus -->
-<h2>🎯 Current Focus</h2>
+## 👩‍💻 About Me
 
-<table>
-  <tr>
-    <td align="center">
-      <img src="https://img.icons8.com/fluency/96/artificial-intelligence.png" width="64" height="64" alt="AI">
-      <br><b>AI Development</b>
-    </td>
-    <td align="center">
-      <img src="https://img.icons8.com/fluency/96/data-configuration.png" width="64" height="64" alt="Data Science">
-      <br><b>Data Science</b>
-    </td>
-    <td align="center">
-      <img src="https://img.icons8.com/fluency/96/stack-of-coins.png" width="64" height="64" alt="Finance">
-      <br><b>Finance Tech</b>
-    </td>
-    <td align="center">
-      <img src="https://img.icons8.com/fluency/96/robot-2.png" width="64" height="64" alt="Automation">
-      <br><b>AI Automation</b>
-    </td>
-  </tr>
-</table>
+I'm a BCA student specializing in **Artificial Intelligence and Machine Learning**, interested in using technology and data to solve real-world problems.
 
-<!-- SVG Separator -->
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" alt="Separator">
+- Exploring **Product Management** and internship opportunities.
+- Currently learning **Backend Development, AI/ML, and Data Science**.
+- Interested in product thinking, user experience, and building practical solutions.
+- I enjoy collaborating on projects, competitions, and hackathons.
 
-<!-- GitHub Analytics -->
-<h2>📊 GitHub Analytics</h2>
+## 🎯 Current Focus
 
-<table>
-  <tr>
-    <td colspan="2">
-      <img src="https://github-readme-activity-graph.vercel.app/graph?username=tanmayast9&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=00f7ff&line=00f7ff&point=ff0055" alt="Activity Graph">
-    </td>
-  </tr>
-</table>
+- **Backend Development** — Python, Flask, FastAPI, Django, APIs, and databases.
+- **AI/ML & Data Science** — Strengthening fundamentals and applying them through projects.
+- **Product Management** — Understanding user problems, product strategy, and execution.
 
-<!-- Contribution Snake - Generate with GitHub Actions -->
-<!-- <img src="https://raw.githubusercontent.com/tanmayast9/tanmayast9/output/github-contribution-grid-snake.svg" alt="Snake Animation"> -->
+## ⚡ Tech Stack & Tools
 
-<!-- Visitor Counter -->
-<p align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=tanmayast9.tanmayast9&left_color=0d1117&right_color=00f7ff&title=Visitors" alt="Visitor Counter">
-</p>
+### Programming & Backend
 
-<!-- SVG Separator -->
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" alt="Separator">
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java Enterprise](https://img.shields.io/badge/Java_Enterprise-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 
-<!-- Achievements -->
-<h2>🏆 Achievements</h2>
+### Databases & API Tools
+
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black)
+
+### Web & Development Tools
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![PyCharm](https://img.shields.io/badge/PyCharm-000000?style=flat-square&logo=pycharm&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+
+### Automation & Design
+
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
+![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+
+---
+
+## 🚀 Featured Projects
+
+### 1. RoamWise
+A travel-focused project exploring better ways to discover and plan trips.
+
+[🌐 Live Demo](https://roam-wise-kappa.vercel.app/) | [💻 GitHub](https://github.com/tanmayast9/RoamWise)
+
+### 2. Goat & Tiger
+An interactive project built around the traditional strategy game.
+
+[🌐 Live Demo](https://goat-tiger.vercel.app/) | [💻 GitHub](https://github.com/tanmayast9/goat-tiger)
+
+### 3. MPLAD-S
+A project focused on public works and development tracking.
+
+[💻 GitHub Repository](https://github.com/yashsejuro-pixel/MPLAD-S)
+
+### 4. Finance Tracker
+A project focused on tracking and managing financial information.
+
+[💻 GitHub Repository](https://github.com/tanmayast9/finance-tracker)
+
+---
+
+## 🏆 Achievements
+
+- 🥇 **SIH Internal Hackathon Winner**
+- 🏆 **UI/UX Competition Winner** — KLE-level
+- 🎖️ **Data Science Competition Finalist** — State-level
+
+---
+
+## 🤝 Connect With Me
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=tanmayast9&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f7ff&text_color=c9d1d9" alt="Profile Details">
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/🎯-Open%20Source-00f7ff?style=for-the-badge">
-  <img src="https://img.shields.io/badge/🔥-Top%20Contributor-ff0055?style=for-the-badge">
-  <img src="https://img.shields.io/badge/⭐-Star%20Developer-9b59b6?style=for-the-badge">
-  <img src="https://img.shields.io/badge/💡-Innovation%20Award-00ff88?style=for-the-badge">
-</p>
-
-<!-- SVG Separator -->
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" alt="Separator">
-
-<!-- Connect -->
-<h2>🔗 Connect</h2>
-
-<p align="center">
-  <a href="https://github.com/tanmayast9">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  </a>
-  <a href="https://linkedin.com/in/tanmaya-tilavalli-8b79272a7">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="https://twitter.com/Tanmayast11">
-    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X">
-  </a>
   <a href="mailto:tanmayatilavalli@gmail.com">
-    <img src="https://img.shields.io/badge/Email-00f7ff?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+  </a>
+  <a href="https://www.linkedin.com/in/tanmaya-tilavalli-8b79272a7/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="https://portfolio-website-bay-xi-70.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio">
   </a>
 </p>
 
-<!-- Footer Wave -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" alt="Wave">
-
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=400&size=14&duration=4000&pause=500&color=00f7ff&center=true&vCenter=true&width=400&lines=Built%20with%20❤️%20by%20Tanmaya%20Tilavalli" alt="Footer">
-</p>
-
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" alt="Footer banner">
 </div>
