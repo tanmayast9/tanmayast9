@@ -82,7 +82,7 @@ An interactive project built around the traditional strategy game.
 ### 3. MPLAD-S
 A project focused on public works and development tracking.
 
-[💻 GitHub Repository](https://github.com/yashsejuro-pixel/MPLAD-S)
+[🌐 Live Demo](http://13.48.137.1:3000/) | [💻 GitHub](https://github.com/yashsejuro-pixel/MPLAD-S)
 
 ### 4. Finance Tracker
 A project focused on tracking and managing financial information.
